@@ -1,0 +1,265 @@
+====================================================================================================
+CONFIG 12 | RUN 1
+====================================================================================================
+Chunk size: 512
+Chunk overlap: 76
+Overlap percentage: 15%
+
+Vrijeme chunkinga: 0.004608 sekundi
+Ukupno chunkova: 170
+Vrijeme embeddinga: 23.355256 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6705
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.6701
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+Score: 0.6604
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Updated LEDs LD6 and LD7 in Table 6. Assignment of control ports to LED.
+Added Section 9 STM32H745I-DISCO and STM32H750B-DK product information and included 
+Product marking within.
+9-Sep-2021 8
+Updated Figure 4 and Figure 5.
+Added limitation to pins A[2...5] of ARDUINO® connector CN7 in Table 7. ARDUINO® connectors 
+(CN2, CN3, CN6, and CN7).
+16-Dec-2022 9
+Updated Product marking, STM32H745I-DISCO and STM32H750B-DK product history, and Board 
+revision history.
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 45.370369 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6671
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+Score: 0.6612
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived 
+from this +5 V line.
+A power supply unit or auxiliary equipment complying with the EN 62368 1:2014/A11:2017 standard or the 
+standard replacing it must power the product. It must also be a safety extra-low voltage (SELV) with limited power 
+capability.
+
+--------------------------------------------------
+Score: 0.6578
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red
+
+Vrijeme za pitanje: 34.424259 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7141
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PK1 J15 ARD_D4
+PK2 H17 LCD_G7
+PK3 C8 LCD_B4
+PK4 B8 LCD_B5
+PK5 A8 LCD_B6
+PK6 C7 LCD_B7
+PK7 D7 LCD_DE
+- L16 DSI_CK_P
+- L17 DSI_CK_N
+- M16 DSI_D0_P
+- M17 DSI_D0_N
+- K16 DSI_D1_P
+- K17 DSI_D1_N
+- T1 ARD_A2
+- T2 ARD_A3
+- R1 ARD_A4
+- R2 ARD_A5
+- E9 VDD
+- E11 VDD
+- F5 VDD
+- G5 VDD
+- G13 VDD
+- H5 VDD
+- H13 VDD
+- J13 VDD
+- K13 VDD
+- L13 VDD
+- M13 VDD
+- N12 VDD
+- N11 VDD
+- N10 VDD
+- N7 VDD
+- L5 VDD
+- K5 VDD
+- E6 VDD
+P11 F1 VDDIO_SD1
+P12 E1 VLX
+P13 F2 VSSIO_SD
+P14 U11 VCAP1
+
+--------------------------------------------------
+Score: 0.7063
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PE15 R11 SDRAM_D12
+PF0 G4 SDRAM_A0
+PF1 G3 SDRAM_A1
+PF2 G1 SDRAM_A2
+PF3 H4 SDRAM_A3
+PF4 J5 SDRAM_A4
+PF5 J4 SDRAM_A5
+PF6 K2 QSPI_BK1_IO3
+PF7 K3 QSPI_BK1_IO2
+PF8 K4 ARD_A1
+PF9 L4 QSPI_BK1_IO1
+PF10 L3 QSPI_CLK
+PF11 T7 SDRAM_SDNRAS
+PF12 R7 SDRAM_A6
+PF13 P7 SDRAM_A7
+PF14 P8 SDRAM_A8
+PF15 R9 SDRAM_A9
+PG0 T8 SDRAM_A10
+PG1 U8 SDRAM_A11
+PG2 H16 LCD_INT
+PG3 H15 ARD_D2
+PG4 H14 SDRAM_BA0
+PG5 G14 SDRAM_BA1
+PG6 G15 QSPI_BK1_NCS
+PG7 F16 Audio_Int
+PG8 F15 SDRAM_SDCLK
+PG9 A10 QSPI_BK2_IO2
+
+--------------------------------------------------
+Score: 0.7017
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PC6 F14 SDIO1_D6
+PC7 F13 SDIO1_D7
+PC8 E13 SDIO1_D0
+PC9 E14 SDIO1_D1
+PC10 A13 SDIO1_D2
+PC11 B13 QSPI_BK2_NCS / SDIO_D3
+PC12 C12 SDIO1_CK
+PC13 E3 WAKEUP
+PC14 C2 OSC32_IN
+PC15 C1 OSC32_OUT
+PD0 D13 SDRAM_D2
+PD1 E12 SDRAM_D3
+PD2 D12 SDIO1_CMD
+PD3 B12 ARD_D13
+PD4 A12 STMOD#4-RTS
+PD5 A11 STMOD#2-TX
+PD6 B11 STMOD#3-RX
+PD7 C11 LCD_DISP
+PD8 U16 SDRAM_D13
+PD9 T17 SDRAM_D14
+PD10 T16 SDRAM_D15
+PD11 R15 QSPI_BK1_IO0
+PD12 R16 IIC4_SCL
+PD13 R17 IIC4_SDA
+PD14 P16 SDRAM_D0
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 53.991194 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 157.145978 sekundi

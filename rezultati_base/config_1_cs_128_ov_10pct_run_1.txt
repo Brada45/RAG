@@ -1,0 +1,144 @@
+====================================================================================================
+CONFIG 1 | RUN 1
+====================================================================================================
+Chunk size: 128
+Chunk overlap: 12
+Overlap percentage: 10%
+
+Vrijeme chunkinga: 0.010786 sekundi
+Ukupno chunkova: 687
+Vrijeme embeddinga: 50.334181 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6929
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+
+--------------------------------------------------
+Score: 0.6915
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+• Removed Electrical schematics
+27-Apr-2021 7
+Updated LEDs LD6 and LD7 in Table 6. Assignment of control ports to LED.
+
+--------------------------------------------------
+Score: 0.6824
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 49.889370 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6926
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+• Removed Electrical schematics
+27-Apr-2021 7
+Updated LEDs LD6 and LD7 in Table 6. Assignment of control ports to LED.
+
+--------------------------------------------------
+Score: 0.6894
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+
+--------------------------------------------------
+Score: 0.6866
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 23.112335 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7377
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The USART3 serial interface is directly available as a Virtual COM port of the PC, connected to the STLINK-V3E
+
+--------------------------------------------------
+Score: 0.7354
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+
+--------------------------------------------------
+Score: 0.7279
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PC6 F14 SDIO1_D6
+PC7 F13 SDIO1_D7
+PC8 E13 SDIO1_D0
+PC9 E14 SDIO1_D1
+PC10 A13 SDIO1_D2
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 42.318127 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 165.665449 sekundi

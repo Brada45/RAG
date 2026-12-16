@@ -1,0 +1,260 @@
+====================================================================================================
+CONFIG 16 | RUN 3
+====================================================================================================
+Chunk size: 1024
+Chunk overlap: 102
+Overlap percentage: 10%
+
+Vrijeme chunkinga: 0.003488 sekundi
+Ukupno chunkova: 95
+Vrijeme embeddinga: 6.687593 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7171
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived 
+from this +5 V line.
+A power supply unit or auxiliary equipment complying with the EN 62368 1:2014/A11:2017 standard or the 
+standard replacing it must power the product. It must also be a safety extra-low voltage (SELV) with limited power 
+capability.
+Supplying the board through the STLINK-V3E USB port
+To power the STM32H745I-DISCO and STM32H750B-DK in this way, the USB host (a PC) gets connected to the 
+Micro-B USB receptacle of the board via 
+--------------------------------------------------
+Score: 0.7161
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.7026
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 44.095640 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7052
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived 
+from this +5 V line.
+A power supply unit or auxiliary equipment complying with the EN 62368 1:2014/A11:2017 standard or the 
+standard replacing it must power the product. It must also be a safety extra-low voltage (SELV) with limited power 
+capability.
+Supplying the board through the STLINK-V3E USB port
+To power the STM32H745I-DISCO and STM32H750B-DK in this way, the USB host (a PC) gets connected to the 
+Micro-B USB receptacle of the board via 
+--------------------------------------------------
+Score: 0.7040
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.6994
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red
+
+Vrijeme za pitanje: 23.462755 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7801
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+- J9 VSS
+- J10 VSS
+- J11 VSS
+- K7 VSS
+- K8 VSS
+- K9 VSS
+- L7 VSS
+- L8 VSS
+- U1 VSS
+- P1 VSSA
+- N1 VREF-
+- P17 VDD33_DSI
+- N17 VDD12_DSI_CAP
+- J16 VSSDSI1
+- J17 VSSDSI2
+- K15 VSSDSI3
+- L15 VSSDSI4
+- M15 VSSDSI5
+ 
+1. For 10 Mbit/s half-duplex MII communication, SB3 and SB4 must be ON.
+ 
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 29/42
+
+--------------------------------------------------
+Score: 0.7633
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+memory
+U1: 1-Gbit Quad-SPI NOR flash memory
+U2: -
+• R53/R62/R54/R56/R60/SB8/SB48 ON
+• R14/R3/R2/R9/SB2/C15 OFF
+6.14 Virtual COM port
+Quad-SPI NOR flash memory
+The USART3 serial interface is directly available as a Virtual COM port of the PC, connected to the STLINK-V3E 
+USB connector (CN14). The Virtual COM port settings are the following:
+• 115200 bauds
+• 8-bit data
+• no parity
+• 1 stop bit
+• no flow control
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 15/42
+
+--------------------------------------------------
+Score: 0.7608
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+R7 G17 VDD50_USB
+R8 F17 VDD_USB33
+- L1 VDDA
+- M1 VREF+
+- B1 VBAT
+- A1 VSS
+- C10 VSS
+- C13 VSS
+- C16 VSS
+- G16 VSS
+- J3 VSS
+- N16 VSS
+- U17 VSS
+- T12 VSS
+- R8 VSS
+- L9 VSS
+- L11 VSS
+- K10 VSS
+- K11 VSS
+- A17 VSS
+- L10 VSS
+- B6 VSS
+- B2 VSS
+- R2 VSS
+- G7 VSS
+- G8 VSS
+- G9 VSS
+- G10 VSS
+- G11 VSS
+- H7 VSS
+- H8 VSS
+- H9 VSS
+- H10 VSS
+- H11 VSS
+- J7 VSS
+- J8 VSS
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 28/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 58.209124 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 132.458870 sekundi

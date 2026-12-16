@@ -1,0 +1,287 @@
+====================================================================================================
+CONFIG 19 | RUN 3
+====================================================================================================
+Chunk size: 1024
+Chunk overlap: 256
+Overlap percentage: 25%
+
+Vrijeme chunkinga: 0.005819 sekundi
+Ukupno chunkova: 100
+Vrijeme embeddinga: 7.395667 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7606
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.7026
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+Score: 0.6918
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+31-Jan-2020 5 Updated SMPS/LDO power supply in Section 6.4 Power supply for hardware/firmware mismatch 
+deadlock recovery.
+21-Apr-2020 6
+Updated for Ethernet half-duplex support:
+• Updated Section 6.10 Ethernet
+• Updated PH2 and PH3 in Table 16. STM32H745I-DISCO and STM32H750B-DK I/O 
+assignment
+Updated the document structure:
+• Updated Federal Communications Commission (FCC) and Industry Canada (IC) Compliance 
+Statements
+• Added CE conformity
+• Removed Electrical schematics
+27-Apr-2021 7
+Updated LEDs LD6 and LD7 in Table 6. Assignment of control ports to LED.
+Added Section 9 STM32H745I-DISCO and STM32H750B-DK product information and included 
+Product marking within.
+9-Sep-2021 8
+Upd
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 45.012469 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7547
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.6994
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+Score: 0.6838
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+31-Jan-2020 5 Updated SMPS/LDO power supply in Section 6.4 Power supply for hardware/firmware mismatch 
+deadlock recovery.
+21-Apr-2020 6
+Updated for Ethernet half-duplex support:
+• Updated Section 6.10 Ethernet
+• Updated PH2 and PH3 in Table 16. STM32H745I-DISCO and STM32H750B-DK I/O 
+assignment
+Updated the document structure:
+• Updated Federal Communications Commission (FCC) and Industry Canada (IC) Compliance 
+Statements
+• Added CE conformity
+• Removed Electrical schematics
+27-Apr-2021 7
+Updated LEDs LD6 and LD7 in Table 6. Assignment of control ports to LED.
+Added Section 9 STM32H745I-DISCO and STM32H750B-DK product information and included 
+Product marking within.
+9-Sep-2021 8
+Upd
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red
+
+Vrijeme za pitanje: 19.478139 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7801
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+- J9 VSS
+- J10 VSS
+- J11 VSS
+- K7 VSS
+- K8 VSS
+- K9 VSS
+- L7 VSS
+- L8 VSS
+- U1 VSS
+- P1 VSSA
+- N1 VREF-
+- P17 VDD33_DSI
+- N17 VDD12_DSI_CAP
+- J16 VSSDSI1
+- J17 VSSDSI2
+- K15 VSSDSI3
+- L15 VSSDSI4
+- M15 VSSDSI5
+ 
+1. For 10 Mbit/s half-duplex MII communication, SB3 and SB4 must be ON.
+ 
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 29/42
+
+--------------------------------------------------
+Score: 0.7608
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+R7 G17 VDD50_USB
+R8 F17 VDD_USB33
+- L1 VDDA
+- M1 VREF+
+- B1 VBAT
+- A1 VSS
+- C10 VSS
+- C13 VSS
+- C16 VSS
+- G16 VSS
+- J3 VSS
+- N16 VSS
+- U17 VSS
+- T12 VSS
+- R8 VSS
+- L9 VSS
+- L11 VSS
+- K10 VSS
+- K11 VSS
+- A17 VSS
+- L10 VSS
+- B6 VSS
+- B2 VSS
+- R2 VSS
+- G7 VSS
+- G8 VSS
+- G9 VSS
+- G10 VSS
+- G11 VSS
+- H7 VSS
+- H8 VSS
+- H9 VSS
+- H10 VSS
+- H11 VSS
+- J7 VSS
+- J8 VSS
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 28/42
+
+--------------------------------------------------
+Score: 0.7366
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+7.2 USB OTG FS Micro-AB connector (CN13)
+Figure 7. USB OTG Micro-AB connector (CN13) front view
+Table 9. USB OTG FS Micro-AB connector (CN13)
+Pin number Description Pin number Description
+1 VBUS 4 ID
+2 D- 5 GND
+3 D+ - -
+7.3 Ethernet RJ45 connector (CN1)
+Figure 8. Ethernet RJ45 connector (CN1) front view
+Table 10. Ethernet RJ45 connector (CN1)
+Pin number Description Pin number Description
+1 Tx+ 7 Nc7
+2 Tx- 8 Nc8
+3 Rx+ 9 K, yellow LED
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 54.002726 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 125.895147 sekundi

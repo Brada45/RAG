@@ -1,0 +1,335 @@
+====================================================================================================
+CONFIG 25 | RUN 1
+====================================================================================================
+Chunk size: 2048
+Chunk overlap: 614
+Overlap percentage: 30%
+
+Vrijeme chunkinga: 0.002937 sekundi
+Ukupno chunkova: 61
+Vrijeme embeddinga: 5.842661 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7011
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+Score: 0.6642
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Revision history
+Table 20. Document revision history
+Date Revision Changes
+8-Jan-2019 1 Initial release.
+1-Apr-2019 2
+Updated Figure 1 and Figure 2 on the cover page and reorganized the beginning of the document:
+• Updated Features
+• Updated Ordering information
+• Updated Product marking
+• Added Codification
+• Added Development environment
+6-May-2019 3 Updated the description of the SMPS/LDO power supply default modes in Section 6.4 Power 
+Supply.
+12-Sep-2019 4
+Updated the descriptions of pins ARD_D0 and ARD_D1 of ARDUINO® connector CN6 in Figure 29. 
+ARDUINO® connectors and correspondingly in Table 6. ARDUINO® connectors (CN2, CN3, CN6, 
+and CN7).
+Updated all schematics related to ST
+--------------------------------------------------
+Score: 0.6532
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PK1 J15 ARD_D4
+PK2 H17 LCD_G7
+PK3 C8 LCD_B4
+PK4 B8 LCD_B5
+PK5 A8 LCD_B6
+PK6 C7 LCD_B7
+PK7 D7 LCD_DE
+- L16 DSI_CK_P
+- L17 DSI_CK_N
+- M16 DSI_D0_P
+- M17 DSI_D0_N
+- K16 DSI_D1_P
+- K17 DSI_D1_N
+- T1 ARD_A2
+- T2 ARD_A3
+- R1 ARD_A4
+- R2 ARD_A5
+- E9 VDD
+- E11 VDD
+- F5 VDD
+- G5 VDD
+- G13 VDD
+- H5 VDD
+- H13 VDD
+- J13 VDD
+- K13 VDD
+- L13 VDD
+- M13 VDD
+- N12 VDD
+- N11 VDD
+- N10 VDD
+- N7 VDD
+- L5 VDD
+- K5 VDD
+- E6 VDD
+P11 F1 VDDIO_SD1
+P12 E1 VLX
+P13 F2 VSSIO_SD
+P14 U11 VCAP1
+P15 D17 VCAP2
+R1 A7 VCAP3
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 27/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 66.203405 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6980
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+6.15 RGB LCD
+The onboard color display is a 4.3‑inch 480×272 TFT LCD with a capacitive touch panel. It is connected to the 
+STM32H745XIH6/STM32H750XBH6 LCD interface.
+6.16 Buttons and LEDs
+The black button (B2), located on the board top side, is the reset of the STM32H745XIH6 and STM32H750XBH6 
+microcontrollers. Refer to Figure 4. STM32H745I-DISCO and STM32H750B-DK Discovery main board top layout. 
+The blue button (B1), located on the top side, is available for use as a digital input or as a wake-up alternate 
+function.
+Table 7 summarizes the assignment of the control ports to the LED indicators.
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wa
+--------------------------------------------------
+Score: 0.6588
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Revision history
+Table 20. Document revision history
+Date Revision Changes
+8-Jan-2019 1 Initial release.
+1-Apr-2019 2
+Updated Figure 1 and Figure 2 on the cover page and reorganized the beginning of the document:
+• Updated Features
+• Updated Ordering information
+• Updated Product marking
+• Added Codification
+• Added Development environment
+6-May-2019 3 Updated the description of the SMPS/LDO power supply default modes in Section 6.4 Power 
+Supply.
+12-Sep-2019 4
+Updated the descriptions of pins ARD_D0 and ARD_D1 of ARDUINO® connector CN6 in Figure 29. 
+ARDUINO® connectors and correspondingly in Table 6. ARDUINO® connectors (CN2, CN3, CN6, 
+and CN7).
+Updated all schematics related to ST
+--------------------------------------------------
+Score: 0.6529
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+7.4 RGB LCD connector
+Figure 9. RGB LCD connector (footprint)
+Table 11. RGB LCD connector
+Pin number Description Pin connection Pin number Description Pin connection
+1 LCD_BL_K - 2 LCD_BL_A -
+3 GND - 4 VDD -
+5 LCD_R0 PI15 6 LCD_R1 PJ0
+7 LCD_R2 PJ1 8 LCD_R3 PH9
+9 LCD_R4 PJ3 10 LCD_R5 PJ4
+11 LCD_R6 PJ5 12 LCD_R7 PJ6
+13 LCD_G0 PJ7 14 LCD_G1 PJ8
+15 LCD_G2 PJ9 16 LCD_G3 PJ10
+17 LCD_G4 PJ11 18 LCD_G5 PI0
+19 LCD_G6 PI1 20 LCD_G7 PK2
+21 LCD_B0 PJ12 22 LCD_B1 PJ13
+23 LCD_B2 PJ14 24 LCD_B3 PJ15
+25 LCD_B4 PK3 26 LCD_B5 PK4
+27 LCD_B6 PK5 28 LCD_B7 PK6
+29 GND - 30 LCD_CLK PI14
+31 LCD_DISP PD7 32 LCD_HSYNC PI12
+33 LCD_VSYNC PI9 34 LCD_DE PK7
+35 GND - 36 GND -
+37 LCD_RST - 38 LCD_INT PG2
+39 LCD_SCL 
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red
+
+Vrijeme za pitanje: 34.976707 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7801
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+- J9 VSS
+- J10 VSS
+- J11 VSS
+- K7 VSS
+- K8 VSS
+- K9 VSS
+- L7 VSS
+- L8 VSS
+- U1 VSS
+- P1 VSSA
+- N1 VREF-
+- P17 VDD33_DSI
+- N17 VDD12_DSI_CAP
+- J16 VSSDSI1
+- J17 VSSDSI2
+- K15 VSSDSI3
+- L15 VSSDSI4
+- M15 VSSDSI5
+ 
+1. For 10 Mbit/s half-duplex MII communication, SB3 and SB4 must be ON.
+ 
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 29/42
+
+--------------------------------------------------
+Score: 0.7608
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+R7 G17 VDD50_USB
+R8 F17 VDD_USB33
+- L1 VDDA
+- M1 VREF+
+- B1 VBAT
+- A1 VSS
+- C10 VSS
+- C13 VSS
+- C16 VSS
+- G16 VSS
+- J3 VSS
+- N16 VSS
+- U17 VSS
+- T12 VSS
+- R8 VSS
+- L9 VSS
+- L11 VSS
+- K10 VSS
+- K11 VSS
+- A17 VSS
+- L10 VSS
+- B6 VSS
+- B2 VSS
+- R2 VSS
+- G7 VSS
+- G8 VSS
+- G9 VSS
+- G10 VSS
+- G11 VSS
+- H7 VSS
+- H8 VSS
+- H9 VSS
+- H10 VSS
+- H11 VSS
+- J7 VSS
+- J8 VSS
+UM2488
+STM32H745I-DISCO and STM32H750B-DK I/O assignment
+UM2488 - Rev 10 page 28/42
+
+--------------------------------------------------
+Score: 0.7366
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+7.2 USB OTG FS Micro-AB connector (CN13)
+Figure 7. USB OTG Micro-AB connector (CN13) front view
+Table 9. USB OTG FS Micro-AB connector (CN13)
+Pin number Description Pin number Description
+1 VBUS 4 ID
+2 D- 5 GND
+3 D+ - -
+7.3 Ethernet RJ45 connector (CN1)
+Figure 8. Ethernet RJ45 connector (CN1) front view
+Table 10. Ethernet RJ45 connector (CN1)
+Pin number Description Pin number Description
+1 Tx+ 7 Nc7
+2 Tx- 8 Nc8
+3 Rx+ 9 K, yellow LED
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 48.003172 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 155.029083 sekundi

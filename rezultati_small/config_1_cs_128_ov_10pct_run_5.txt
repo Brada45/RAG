@@ -1,0 +1,148 @@
+====================================================================================================
+CONFIG 1 | RUN 5
+====================================================================================================
+Chunk size: 128
+Chunk overlap: 12
+Overlap percentage: 10%
+
+Vrijeme chunkinga: 0.019738 sekundi
+Ukupno chunkova: 687
+Vrijeme embeddinga: 21.182625 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7769
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+
+--------------------------------------------------
+Score: 0.7704
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+USB Device.
+The red LED LD5 is lit when an overcurrent occurs.
+
+--------------------------------------------------
+Score: 0.7631
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 21.554809 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7654
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+USB Device.
+The red LED LD5 is lit when an overcurrent occurs.
+
+--------------------------------------------------
+Score: 0.7586
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+
+--------------------------------------------------
+Score: 0.7578
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 22.945745 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7848
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The USART3 serial interface is directly available as a Virtual COM port of the PC, connected to the STLINK-V3E
+
+--------------------------------------------------
+Score: 0.7714
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+
+--------------------------------------------------
+Score: 0.7695
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Table 10. Ethernet RJ45 connector (CN1)
+Pin number Description Pin number Description
+1 Tx+ 7 Nc7
+2 Tx- 8 Nc8
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 40.913870 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 106.618115 sekundi

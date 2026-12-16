@@ -1,0 +1,203 @@
+====================================================================================================
+CONFIG 8 | RUN 1
+====================================================================================================
+Chunk size: 256
+Chunk overlap: 51
+Overlap percentage: 20%
+
+Vrijeme chunkinga: 0.011364 sekundi
+Ukupno chunkova: 350
+Vrijeme embeddinga: 112.497079 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5537
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+
+--------------------------------------------------
+Score: 0.5256
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.5140
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+The STM32H745I-DISCO and STM32H750B-DK boards can also be supplied from a USB power source that
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 30.083042 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5433
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Table 7. Assignment of control ports to LEDs
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+
+--------------------------------------------------
+Score: 0.5236
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+The STM32H745I-DISCO and STM32H750B-DK boards can also be supplied from a USB power source that
+
+--------------------------------------------------
+Score: 0.4995
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+USB Device.
+The red LED LD5 is lit when an overcurrent occurs.
+Note: The STM32H745I-DISCO and STM32H750B-DK boards must be powered by an external power supply when 
+using the OTG function.
+6.9 eMMC
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red
+
+Vrijeme za pitanje: 24.428295 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5403
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+R7 G17 VDD50_USB
+R8 F17 VDD_USB33
+- L1 VDDA
+- M1 VREF+
+- B1 VBAT
+- A1 VSS
+- C10 VSS
+- C13 VSS
+- C16 VSS
+- G16 VSS
+- J3 VSS
+- N16 VSS
+
+--------------------------------------------------
+Score: 0.5369
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PE15 R11 SDRAM_D12
+PF0 G4 SDRAM_A0
+PF1 G3 SDRAM_A1
+PF2 G1 SDRAM_A2
+PF3 H4 SDRAM_A3
+PF4 J5 SDRAM_A4
+PF5 J4 SDRAM_A5
+PF6 K2 QSPI_BK1_IO3
+PF7 K3 QSPI_BK1_IO2
+PF8 K4 ARD_A1
+PF9 L4 QSPI_BK1_IO1
+PF10 L3 QSPI_CLK
+
+--------------------------------------------------
+Score: 0.5329
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Left connectors Right connectors
+Connector Pin 
+number
+Pin 
+name
+MCU pin Function Function MCU pin Pin 
+name
+Pin 
+number
+Connector
+I2C4_SCL PD12 D15 10
+CN2
+Digital
+I2C4_SDA PD13 D14 9
+AVDD - AREF 8
+Ground - GND 7
+CN3
+Power
+1 NC - - SPI2_SCK PD3 D13 6
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 41.717414 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 208.737828 sekundi

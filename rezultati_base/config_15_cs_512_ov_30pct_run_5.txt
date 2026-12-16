@@ -1,0 +1,268 @@
+====================================================================================================
+CONFIG 15 | RUN 5
+====================================================================================================
+Chunk size: 512
+Chunk overlap: 153
+Overlap percentage: 30%
+
+Vrijeme chunkinga: 0.007862 sekundi
+Ukupno chunkova: 198
+Vrijeme embeddinga: 27.453676 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6672
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.6527
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived 
+from this +5 V line.
+A power supply unit or auxiliary equipment complying with the EN 62368 1:2014/A11:2017 standard or the 
+standard replacing it must power the product. It must also be a safety extra-low voltage (SELV) with limited power 
+capability.
+
+--------------------------------------------------
+Score: 0.6509
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+1 Tx+ 7 Nc7
+2 Tx- 8 Nc8
+3 Rx+ 9 K, yellow LED
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 33.648992 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.6612
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived 
+from this +5 V line.
+A power supply unit or auxiliary equipment complying with the EN 62368 1:2014/A11:2017 standard or the 
+standard replacing it must power the product. It must also be a safety extra-low voltage (SELV) with limited power 
+capability.
+
+--------------------------------------------------
+Score: 0.6605
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+LD8 Green ARDUINO PD3
+UM2488
+Hardware layout and configuration
+UM2488 - Rev 10 page 16/42
+
+--------------------------------------------------
+Score: 0.6463
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+1 Tx+ 7 Nc7
+2 Tx- 8 Nc8
+3 Rx+ 9 K, yellow LED
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red STLK COM Green when communication is in progress
+
+Vrijeme za pitanje: 42.543659 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7141
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PK1 J15 ARD_D4
+PK2 H17 LCD_G7
+PK3 C8 LCD_B4
+PK4 B8 LCD_B5
+PK5 A8 LCD_B6
+PK6 C7 LCD_B7
+PK7 D7 LCD_DE
+- L16 DSI_CK_P
+- L17 DSI_CK_N
+- M16 DSI_D0_P
+- M17 DSI_D0_N
+- K16 DSI_D1_P
+- K17 DSI_D1_N
+- T1 ARD_A2
+- T2 ARD_A3
+- R1 ARD_A4
+- R2 ARD_A5
+- E9 VDD
+- E11 VDD
+- F5 VDD
+- G5 VDD
+- G13 VDD
+- H5 VDD
+- H13 VDD
+- J13 VDD
+- K13 VDD
+- L13 VDD
+- M13 VDD
+- N12 VDD
+- N11 VDD
+- N10 VDD
+- N7 VDD
+- L5 VDD
+- K5 VDD
+- E6 VDD
+P11 F1 VDDIO_SD1
+P12 E1 VLX
+P13 F2 VSSIO_SD
+P14 U11 VCAP1
+
+--------------------------------------------------
+Score: 0.7063
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PE15 R11 SDRAM_D12
+PF0 G4 SDRAM_A0
+PF1 G3 SDRAM_A1
+PF2 G1 SDRAM_A2
+PF3 H4 SDRAM_A3
+PF4 J5 SDRAM_A4
+PF5 J4 SDRAM_A5
+PF6 K2 QSPI_BK1_IO3
+PF7 K3 QSPI_BK1_IO2
+PF8 K4 ARD_A1
+PF9 L4 QSPI_BK1_IO1
+PF10 L3 QSPI_CLK
+PF11 T7 SDRAM_SDNRAS
+PF12 R7 SDRAM_A6
+PF13 P7 SDRAM_A7
+PF14 P8 SDRAM_A8
+PF15 R9 SDRAM_A9
+PG0 T8 SDRAM_A10
+PG1 U8 SDRAM_A11
+PG2 H16 LCD_INT
+PG3 H15 ARD_D2
+PG4 H14 SDRAM_BA0
+PG5 G14 SDRAM_BA1
+PG6 G15 QSPI_BK1_NCS
+PG7 F16 Audio_Int
+PG8 F15 SDRAM_SDCLK
+PG9 A10 QSPI_BK2_IO2
+
+--------------------------------------------------
+Score: 0.7048
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin number Description Pin number Description
+1 VDD 10 RESET#
+2 SWDIO(PA13) 9 NA
+3 GND 8 TDI(PA15)
+4 SWCLK(PA14) 7 NA
+5 GND 6 SWO(PB3)
+7.11 STDC14 connector (CN4)
+The STDC14 connector (CN4) can be used to program/debug the microcontroller in an external application board 
+using a cable connected to it.
+Table 15. STDC14 connector (CN4)
+Pin number Description Pin number Description
+1 NC 8 T_SWO
+2 NC 9 NC
+3 3V3 10 T_JTDI
+4 T_SWDIO 11 GNDDETECT
+5 GND 12 T_NRST
+6 T_SWCLK 13 T_VCP_RX
+7 GND 14 T_VCP_TX
+UM2488
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 66.012600 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 169.667308 sekundi

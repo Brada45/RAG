@@ -1,0 +1,195 @@
+====================================================================================================
+CONFIG 7 | RUN 2
+====================================================================================================
+Chunk size: 256
+Chunk overlap: 38
+Overlap percentage: 15%
+
+Vrijeme chunkinga: 0.010920 sekundi
+Ukupno chunkova: 343
+Vrijeme embeddinga: 11.798758 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7844
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+
+--------------------------------------------------
+Score: 0.7652
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived
+
+--------------------------------------------------
+Score: 0.7475
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+USB Device.
+The red LED LD5 is lit when an overcurrent occurs.
+Note: The STM32H745I-DISCO and STM32H750B-DK boards must be powered by an external power supply when 
+using the OTG function.
+6.9 eMMC
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 33.965952 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7767
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Reference Color Name Comment
+B1 Blue USER Wake-up alternate function
+B2 Black RESET -
+LD1 Green VBUS USB FS PA9
+LD2 Green/Red STLK COM Green when communication is in progress
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+
+--------------------------------------------------
+Score: 0.7619
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+setting on STLK on the silkscreen).
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply 
+voltage lines required for the operation of the STM32H745I-DISCO/STM32H750B-DK components are derived
+
+--------------------------------------------------
+Score: 0.7425
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+4 Nc4 10 A, yellow LED
+5 Nc5 11 K, green LED
+6 Rx- 12 A, green LED
+UM2488
+Connectors
+UM2488 - Rev 10 page 18/42
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Green/Red STLK COM Green when communication is in progress
+
+Vrijeme za pitanje: 20.483876 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.7623
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+• R14/R3/R2/R9/SB2/C15 OFF
+6.14 Virtual COM port
+Quad-SPI NOR flash memory
+The USART3 serial interface is directly available as a Virtual COM port of the PC, connected to the STLINK-V3E
+
+--------------------------------------------------
+Score: 0.7608
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+R7 G17 VDD50_USB
+R8 F17 VDD_USB33
+- L1 VDDA
+- M1 VREF+
+- B1 VBAT
+- A1 VSS
+- C10 VSS
+- C13 VSS
+- C16 VSS
+- G16 VSS
+- J3 VSS
+- N16 VSS
+
+--------------------------------------------------
+Score: 0.7540
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+- J9 VSS
+- J10 VSS
+- J11 VSS
+- K7 VSS
+- K8 VSS
+- K9 VSS
+- L7 VSS
+- L8 VSS
+- U1 VSS
+- P1 VSSA
+- N1 VREF-
+- P17 VDD33_DSI
+- N17 VDD12_DSI_CAP
+- J16 VSSDSI1
+- J17 VSSDSI2
+- K15 VSSDSI3
+- L15 VSSDSI4
+- M15 VSSDSI5
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 57.799723 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 124.060084 sekundi

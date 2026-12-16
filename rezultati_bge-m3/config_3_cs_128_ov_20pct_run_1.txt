@@ -1,0 +1,149 @@
+====================================================================================================
+CONFIG 3 | RUN 1
+====================================================================================================
+Chunk size: 128
+Chunk overlap: 25
+Overlap percentage: 20%
+
+Vrijeme chunkinga: 0.015145 sekundi
+Ukupno chunkova: 714
+Vrijeme embeddinga: 171.252470 sekundi
+
+
+####################################################################################################
+PITANJE 1
+####################################################################################################
+
+QUESTION:
+Which color is LD3 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5443
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+
+--------------------------------------------------
+Score: 0.5284
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+LD3 Red STLK Over Current -
+LD4 Green PWR -
+LD5 Green OTG Over Current PH11
+LD6 Red USER1 PI13
+LD7 Green USER2 PJ2
+
+--------------------------------------------------
+Score: 0.5251
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+Red
+
+Vrijeme za pitanje: 21.854565 sekundi
+
+
+####################################################################################################
+PITANJE 2
+####################################################################################################
+
+QUESTION:
+Which color is LD2 led diode.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5587
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+current demand exceeding 500 mA. In such an event, the LD4 LED lights up.
+
+--------------------------------------------------
+Score: 0.5278
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+The LD4 green LED turns ON when the voltage on the power line marked as +5 V is present. All the supply
+
+--------------------------------------------------
+Score: 0.5172
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+unconditionally to the board.
+The LD4 green LED turns ON whenever the whole board is powered.
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+I could not find the answer in the provided context.
+
+Vrijeme za pitanje: 22.434142 sekundi
+
+
+####################################################################################################
+PITANJE 3
+####################################################################################################
+
+QUESTION:
+Which pins numbers are used for USART3_RX and USART3_TX communication.
+
+=== TOP RELEVANT CHUNKS ===
+
+Score: 0.5370
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+R2 N8 VDDIO1
+R3 M5 VDDIO2
+R4 U12 VDDIO33_LDO1
+R5 C17 VDDIO33_LDO2
+R6 A6 VDDIO33_LDO3
+
+--------------------------------------------------
+Score: 0.5325
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+PD12
+ADC3_IN1 
+(PC3) or 
+I2C4_SCL 
+(PD12)
+USART3_RX PB11 D0 1
+
+--------------------------------------------------
+Score: 0.5301
+
+SOURCE: dokumentacija\um2488-discovery-kits-with-stm32h745xi-and-stm32h750xb-mcus-stmicroelectronics.pdf
+
+Pin name Pin number Signal or label
+PA0 N5 STMOD#1-CTS
+PA1 N4 MII_RX_CLK
+PA2 N3 MII_MDIO
+PA3 U2 STMOD#14-PWM
+
+--------------------------------------------------
+
+=== GEMMA ANSWER ===
+
+USART3_RX is on pin PB11. The pin number is D0 1. Information for USART3_TX is not provided in the context.
+
+Vrijeme za pitanje: 49.715341 sekundi
+
+
+====================================================================================================
+ZAVRSNA STATISTIKA
+====================================================================================================
+Ukupno vrijeme izvrsavanja: 265.273064 sekundi
