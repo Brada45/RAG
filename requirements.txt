@@ -6,3 +6,6 @@ boto3
 langchain-community
 langchain-text-splitters
 llama_index
+fastapi
+uvicorn
+ollama
