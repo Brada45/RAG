@@ -30,8 +30,6 @@ collection = client.get_or_create_collection(
     embedding_function=ef,
 )
 
-
-
 @app.get("/ask")  # This creates a GET endpoint at /ask
 def ask(question: str):  # FastAPI automatically reads "question" from the URL query string
     # Step 1: RETRIEVE - search ChromaDB for the 2 most relevant chunks
